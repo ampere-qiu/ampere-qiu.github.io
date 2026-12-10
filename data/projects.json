@@ -85,6 +85,23 @@
   ],
   "nonResearchProjects": [
     {
+      "id": "thanksgiving-conversation-cards",
+      "title": "Gather & Giggle · Thanksgiving Conversation Cards",
+      "category": "Non-research · Family play · November 2026",
+      "summary": "A playful digital card deck I made for our family’s Thanksgiving dinner, inspired by my child learning about the holiday at school. Flip through 35 conversation starters — 21 thoughtful questions about gratitude and kindness, and 14 silly, imaginative prompts — without repeating a question in a round.",
+      "tags": [
+        "Family play",
+        "Gratitude",
+        "Interactive card deck"
+      ],
+      "visualStyle": "thanksgiving",
+      "image": "images/projects/thanksgiving-conversation-cards.svg",
+      "imageAlt": "Gather & Giggle Thanksgiving card design with the original illustrated turkey and a stack of autumn-colored cards",
+      "href": "/conversationcards/",
+      "linkLabel": "Play Gather & Giggle",
+      "projectType": "non-research"
+    },
+    {
       "id": "little-unwind",
       "title": "Little Unwind",
       "category": "Non-research · Wellbeing",
